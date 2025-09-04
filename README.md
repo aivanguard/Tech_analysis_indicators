@@ -19,19 +19,22 @@ Store the API Key in a text file
 Use this example in the code to read it iton the program 
 
 
-Step 3: Select your ticker, period (e.g. days), lookback interval (e.g. 200 days)
+Step 3: Select your ticker, period (e.g. days), lookback interval (e.g. 200 days) or another period.
 Run it in Streamlit such as with the example provided
 
 
 
-Test it in the terminal with this example for Arm Holdings for an hourly period over 100 hours
+Test the inputs in the terminal with this example for Arm Holdings for an hourly period over 100 hours
 
 streamlit run ta_input.py 'ARM' 100 '1h'
 
-STep 4:
-Create the python code for the dashboards and run it as a Streamlit app
+Step 4:
+Create the python code for the dashboards and run it as a Streamlit app with the example
+
+Step 5:
+In order to select other stock tickers or change the settings. such as frequency, and see multiple technical analysis plots use the TA_user_input app.
 
 Disclaimer:
-Figure out your trading strategy with a multitude of indicators (e.g. volatility, volume, etc) that you can get with Twelve data
+Figure out your trading strategy with a multitude of indicators (e.g. volatility, volume, etc) that you can get with Twelve data and buy or sell according to the data provided. 
 
   
