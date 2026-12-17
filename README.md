@@ -37,4 +37,7 @@ In order to select other stock tickers or change the settings. such as frequency
 Disclaimer:
 Figure out your trading strategy with a multitude of indicators (e.g. volatility, volume, etc) that you can get with Twelve data and buy or sell according to the data provided. 
 
+Step 6: After reviewing the buy or sell signals from your strategy based on your technical indicators, try running an ML regressor model to predict a future price based on any subset of the indicators or newly lagged closing price features. Use this example as a template to create a first model run
+https://github.com/aivanguard/ML_analysis_trading_strategy
+
   
